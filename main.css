@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: #080808;
+}
+
+header,
+section h2,
+section h3 {
+    font-family: "Bungee", sans-serif;
+    font-weight: normal;
+}
+
+header {
+    background-color: #f32005;
+    padding: 16px 0;
+}
+
+header h1 {
+    color: #ffffff;
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav li {
+    display: inline;
+    margin-left: 16px;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+header .container,
+section .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+section {
+    padding: 32px 0;
+}
+
+section .container {
+    align-items: flex-start;
+}
+
+section h2 {
+    margin-bottom: 16px;
+}
+
+section p {
+    margin-bottom: 8px;
+}
+
+.store-front {
+    margin-right: 32px;
+}
+
+.brands-list {
+    list-style: none;
+    margin-top: 16px;
+}
+
+.brands-list li {
+    display: inline;
+    margin-right: 8px;
+}
+
+.brands-list img {
+    height: 170px;
+}
+
+.contact-container {
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact-methods {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    width: 100%;
+}
+
+.contact-form {
+    width: 50%;
+}
+
+form input,
+form textarea,
+form button {
+    display: block;
+    width: 320px;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+form textarea {
+    resize: none;
+}
+
+
+form button {
+   background-color: #f32005;
+   color: #fff;
+   border: none;
+}
+
+/* COLUNA DIREITA */
+.social-center {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    margin: 16px 0;
+}
+
+.social-links img {
+    height: 24px;
+}
